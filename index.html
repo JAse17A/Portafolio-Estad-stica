@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio Digital Académico Individual conectado a evidencias PDF en Google Drive." />
+  <title>Portafolio Digital Académico | Evidencias</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       BARRA DE NAVEGACIÓN FIJA (STICKY NAVBAR)
+       ===================================================================== -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="#portada" class="navbar__brand" aria-label="Inicio del portafolio">
+        <span class="navbar__logo" aria-hidden="true">PD</span>
+        <span class="navbar__title">Portafolio Digital</span>
+      </a>
+
+      <button
+        type="button"
+        class="navbar__toggle"
+        id="navToggle"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Navegación principal">
+        <ul class="navbar__list">
+          <li><a href="#portada" class="navbar__link">Portada</a></li>
+          <li><a href="#datos-informativos" class="navbar__link">Datos Informativos</a></li>
+          <li><a href="#resumen-evidencias" class="navbar__link">Resumen</a></li>
+          <li class="navbar__dropdown">
+            <a href="#evidencias" class="navbar__link">Evidencias</a>
+            <ul class="navbar__submenu" aria-label="Categorías de evidencias">
+              <li><a href="#laboratorios" data-filter-jump="laboratorios">1. Laboratorios</a></li>
+              <li><a href="#mapas-mentales" data-filter-jump="mapas-mentales">2. Mapas mentales</a></li>
+              <li><a href="#deberes" data-filter-jump="deberes">3. Deberes (ejercicios)</a></li>
+              <li><a href="#lecciones-grupales" data-filter-jump="lecciones-grupales">4. Lecciones grupales</a></li>
+              <li><a href="#ensayos" data-filter-jump="ensayos">5. Ensayos</a></li>
+              <li><a href="#examenes-escritos" data-filter-jump="examenes-escritos">6. Exámenes escritos</a></li>
+              <li><a href="#dramatizacion" data-filter-jump="dramatizacion">7. Dramatización</a></li>
+              <li><a href="#glosario" data-filter-jump="glosario">8. Glosario</a></li>
+              <li><a href="#otras-evidencias" data-filter-jump="otras-evidencias">9. Otras evidencias</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Cambiar entre modo claro y modo oscuro"
+          title="Cambiar tema"
+        >
+          <span class="theme-toggle__icon" id="themeIcon" aria-hidden="true">🌙</span>
+          <span class="theme-toggle__text" id="themeText">Modo oscuro</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         PORTADA (#portada)
+         Edita aquí el título del portafolio, asignatura y datos del estudiante.
+         =================================================================== -->
+    <section id="portada" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Portafolio Académico Individual · GitHub Pages</span>
+          <h1 class="hero__title">Portafolio Digital de Evidencias</h1>
+          <p class="hero__subtitle">
+            Asignatura: <strong>[Nombre de la Asignatura]</strong>
+          </p>
+          <p class="hero__description">
+            Repositorio académico organizado por categorías oficiales con acceso directo a cada
+            evidencia física escaneada en PDF y alojada en Google Drive, manteniendo correspondencia
+            exacta con el portafolio físico.
+          </p>
+
+          <div class="hero__student">
+            <div class="hero__student-item">
+              <span class="hero__student-label">Estudiante</span>
+              <span class="hero__student-value">[Nombres y Apellidos del Estudiante]</span>
+            </div>
+            <div class="hero__student-item">
+              <span class="hero__student-label">Período Académico</span>
+              <span class="hero__student-value">[Ej. 2026 - 2027]</span>
+            </div>
+          </div>
+
+          <div class="hero__actions">
+            <a href="#evidencias" class="btn btn--primary">Explorar evidencias</a>
+            <a href="#datos-informativos" class="btn btn--outline">Ver datos informativos</a>
+          </div>
+        </div>
+
+        <aside class="hero__card" aria-label="Ficha rápida del portafolio">
+          <div class="hero__card-header">
+            <span class="badge badge--ready">Estructura oficial · 9 secciones</span>
+          </div>
+          <ul class="hero__checklist">
+            <li>Evidencias escaneadas en formato PDF</li>
+            <li>Calificación visible en cada documento</li>
+            <li>Carpetas de Drive homologadas por sección</li>
+            <li>Permiso: <em>Cualquier persona con el enlace</em></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         DATOS INFORMATIVOS (#datos-informativos)
+         Reemplaza los valores entre corchetes y el enlace principal de Drive.
+         =================================================================== -->
+    <section id="datos-informativos" class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Información institucional</span>
+          <h2 class="section__title">Datos Informativos</h2>
+          <p class="section__subtitle">
+            Ficha académica editable del estudiante, asignatura y enlace raíz en Google Drive.
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <span class="info-card__label">Institución</span>
+            <p class="info-card__value">[Nombre de la Universidad / Institución]</p>
+          </article>
+          <article class="info-card">
+            <span class="info-card__label">Facultad</span>
+            <p class="info-card__value">[Nombre de la Facultad]</p>
+          </article>
+          <article class="info-card">
+            <span class="info-card__label">Carrera</span>
+            <p class="info-card__value">[Nombre de la Carrera]</p>
+          </article>
+          <article class="info-card">
+            <span class="info-card__label">Asignatura</span>
+            <p class="info-card__value">[Nombre de la Asignatura]</p>
+          </article>
+          <article class="info-card">
+            <span class="info-card__label">Docente</span>
+            <p class="info-card__value">[Título y Nombre del Docente]</p>
+          </article>
+          <article class="info-card">
+            <span class="info-card__label">Período Académico</span>
+            <p class="info-card__value">[Ej. Octubre 2026 – Marzo 2027]</p>
+          </article>
+          <article class="info-card">
+            <span class="info-card__label">Estudiante</span>
+            <p class="info-card__value">[Nombres y Apellidos]</p>
+          </article>
+          <article class="info-card info-card--highlight">
+            <span class="info-card__label">Carpeta Principal en Google Drive</span>
+            <p class="info-card__value">
+              <!-- PEGA AQUÍ EL ENLACE A LA CARPETA RAÍZ DEL PORTAFOLIO EN GOOGLE DRIVE -->
+              <a
+                href="#"
+                class="info-card__link drive-link"
+                data-drive-status="pending"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Abrir carpeta raíz en Drive ↗
+              </a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PANEL DE RESUMEN Y COINCIDENCIA CON EL PORTAFOLIO FÍSICO
+         Calculado dinámicamente por js/app.js según las tarjetas existentes.
+         =================================================================== -->
+    <section id="resumen-evidencias" class="section section--compact">
+      <div class="container">
+        <div class="summary-panel" aria-labelledby="summaryTitle">
+          <div class="summary-panel__top">
+            <div>
+              <span class="section__tag">Control de coincidencia</span>
+              <h2 id="summaryTitle" class="summary-panel__title">
+                Resumen del Portafolio Digital vs. Físico
+              </h2>
+            </div>
+            <a href="#evidencias" class="btn btn--outline btn--sm">Ir al índice de secciones ↑</a>
+          </div>
+
+          <div class="summary-panel__stats">
+            <div class="stat-box">
+              <span class="stat-box__number" id="totalEvidencias">0</span>
+              <span class="stat-box__label">Evidencias registradas</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box__number" id="totalListas">0</span>
+              <span class="stat-box__label">Con enlace listo</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box__number" id="totalPendientes">0</span>
+              <span class="stat-box__label">Pendientes de enlace</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box__number">9</span>
+              <span class="stat-box__label">Secciones obligatorias</span>
+            </div>
+          </div>
+
+          <div class="summary-panel__rules" role="note" aria-label="Estándar técnico obligatorio">
+            <p>
+              <strong>Estándar obligatorio:</strong>
+              PDF nombrado como <code>Sección_N°_Tema_Fecha_Apellido.pdf</code> ·
+              Carpetas en Google Drive con el mismo nombre de cada sección ·
+              Permiso de lectura: <em>«Cualquier persona con el enlace»</em>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN PRINCIPAL DE EVIDENCIAS (#evidencias)
+         Contiene el panel de filtros/pestañas y las 9 subsecciones obligatorias.
+         =================================================================== -->
+    <section id="evidencias" class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Rúbrica oficial</span>
+          <h2 class="section__title">Evidencias Digitales</h2>
+          <p class="section__subtitle">
+            Filtra por categoría o recorre las 9 secciones obligatorias para consultar cada PDF en Google Drive.
+          </p>
+        </div>
+
+        <!-- Panel de filtros / pestañas interactivo -->
+        <div class="filter-bar" role="tablist" aria-label="Filtrar evidencias por categoría">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+            Todas <span class="filter-btn__count" data-filter-count="all">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="laboratorios" role="tab" aria-selected="false">
+            1. Laboratorios <span class="filter-btn__count" data-filter-count="laboratorios">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="mapas-mentales" role="tab" aria-selected="false">
+            2. Mapas mentales <span class="filter-btn__count" data-filter-count="mapas-mentales">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="deberes" role="tab" aria-selected="false">
+            3. Deberes <span class="filter-btn__count" data-filter-count="deberes">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="lecciones-grupales" role="tab" aria-selected="false">
+            4. Lecciones grupales <span class="filter-btn__count" data-filter-count="lecciones-grupales">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="ensayos" role="tab" aria-selected="false">
+            5. Ensayos <span class="filter-btn__count" data-filter-count="ensayos">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="examenes-escritos" role="tab" aria-selected="false">
+            6. Exámenes escritos <span class="filter-btn__count" data-filter-count="examenes-escritos">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="dramatizacion" role="tab" aria-selected="false">
+            7. Dramatización <span class="filter-btn__count" data-filter-count="dramatizacion">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="glosario" role="tab" aria-selected="false">
+            8. Glosario <span class="filter-btn__count" data-filter-count="glosario">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="otras-evidencias" role="tab" aria-selected="false">
+            9. Otras <span class="filter-btn__count" data-filter-count="otras-evidencias">0</span>
+          </button>
+        </div>
+
+        <!-- ===============================================================
+             GUÍA RÁPIDA PARA AGREGAR NUEVAS EVIDENCIAS:
+             1. Ubica la subsección correspondiente (ej. #deberes).
+             2. Copia y pega el bloque <article class="evidence-card">...</article>
+                dentro de su <div class="evidence-grid">.
+             3. Actualiza el número, tema, fecha, descripción y el nombre PDF
+                con el formato: Sección_N°_Tema_Fecha_Apellido.pdf.
+             4. En el enlace <a class="evidence-card__btn drive-link"...>:
+                - Reemplaza href="#" por la URL pública de Google Drive.
+                - Cambia data-drive-status="pending" a data-drive-status="ready".
+                - Actualiza la insignia de estado a:
+                  <span class="badge badge--ready">Escaneado con calificación visible</span>
+                  (o "Enlace listo").
+             Los contadores totales y por sección se actualizan automáticamente.
+             =============================================================== -->
+
+        <div class="evidence-sections">
+          <!-- 1. LABORATORIOS -->
+          <section id="laboratorios" class="evidence-section" data-category="laboratorios">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">1. Laboratorios</h3>
+                <p class="evidence-section__desc">Prácticas de laboratorio, guías resueltas y reportes escaneados.</p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <!-- PLANTILLA DE TARJETA: Duplica este <article> para agregar otra evidencia -->
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Tema del laboratorio]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-10-12">12/10/2026</time></p>
+                <p class="evidence-card__desc">
+                  Breve descripción de la práctica realizada y resultados verificados.
+                </p>
+                <p class="evidence-card__filename" title="Formato estándar obligatorio">
+                  <code>Laboratorios_01_Tema_12-10-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <!-- PEGAR AQUÍ EL ENLACE DE GOOGLE DRIVE Y CAMBIAR data-drive-status="ready" -->
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 2. MAPAS MENTALES -->
+          <section id="mapas-mentales" class="evidence-section" data-category="mapas-mentales">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">2. Mapas mentales</h3>
+                <p class="evidence-section__desc">Organizadores gráficos, síntesis visuales y esquemas conceptuales.</p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Tema del mapa mental]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-10-15">15/10/2026</time></p>
+                <p class="evidence-card__desc">
+                  Síntesis gráfica de los conceptos principales de la unidad revisada en clase.
+                </p>
+                <p class="evidence-card__filename">
+                  <code>MapasMentales_01_Tema_15-10-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 3. DEBERES (EJERCICIOS) -->
+          <section id="deberes" class="evidence-section" data-category="deberes">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">3. Deberes (ejercicios)</h3>
+                <p class="evidence-section__desc">Tareas autónomas, resolución de ejercicios y actividades asignadas.</p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Tema del deber]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-10-18">18/10/2026</time></p>
+                <p class="evidence-card__desc">
+                  Resolución paso a paso de los ejercicios propuestos con firma o calificación visible.
+                </p>
+                <p class="evidence-card__filename">
+                  <code>Deberes_01_Tema_18-10-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 4. LECCIONES GRUPALES -->
+          <section id="lecciones-grupales" class="evidence-section" data-category="lecciones-grupales">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">4. Lecciones grupales</h3>
+                <p class="evidence-section__desc">Evaluaciones y talleres desarrollados en equipo dentro del aula.</p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Tema de la lección grupal]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-10-22">22/10/2026</time></p>
+                <p class="evidence-card__desc">
+                  Desarrollo colaborativo de la lección con integrantes y calificación visible.
+                </p>
+                <p class="evidence-card__filename">
+                  <code>LeccionesGrupales_01_Tema_22-10-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 5. ENSAYOS -->
+          <section id="ensayos" class="evidence-section" data-category="ensayos">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">5. Ensayos</h3>
+                <p class="evidence-section__desc">Textos argumentativos, análisis críticos y reflexiones académicas.</p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Tema del ensayo]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-10-26">26/10/2026</time></p>
+                <p class="evidence-card__desc">
+                  Ensayo académico estructurado con introducción, desarrollo argumental y conclusiones.
+                </p>
+                <p class="evidence-card__filename">
+                  <code>Ensayos_01_Tema_26-10-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 6. EXÁMENES ESCRITOS -->
+          <section id="examenes-escritos" class="evidence-section" data-category="examenes-escritos">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">6. Exámenes escritos</h3>
+                <p class="evidence-section__desc">Pruebas parciales, evaluaciones sumativas y exámenes corregidos.</p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Examen parcial / unidad]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-11-05">05/11/2026</time></p>
+                <p class="evidence-card__desc">
+                  Evaluación escrita escaneada íntegramente con puntaje y observaciones del docente.
+                </p>
+                <p class="evidence-card__filename">
+                  <code>ExamenesEscritos_01_Tema_05-11-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 7. DRAMATIZACIÓN -->
+          <section id="dramatizacion" class="evidence-section" data-category="dramatizacion">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">7. Dramatización</h3>
+                <p class="evidence-section__desc">
+                  Guiones, rúbricas o registros documentales.
+                  <span class="evidence-section__note">Aplica cuando la asignatura lo contemple.</span>
+                </p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Actividad de dramatización]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-11-10">10/11/2026</time></p>
+                <p class="evidence-card__desc">
+                  Guion, ficha de evaluación o respaldo escaneado de la actividad escénica.
+                </p>
+                <p class="evidence-card__filename">
+                  <code>Dramatizacion_01_Tema_10-11-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 8. GLOSARIO -->
+          <section id="glosario" class="evidence-section" data-category="glosario">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">8. Glosario</h3>
+                <p class="evidence-section__desc">Compilación de términos técnicos y definiciones clave de la materia.</p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Glosario de la unidad]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-11-15">15/11/2026</time></p>
+                <p class="evidence-card__desc">
+                  Definiciones técnicas organizadas alfabéticamente con fuentes y revisión docente.
+                </p>
+                <p class="evidence-card__filename">
+                  <code>Glosario_01_Tema_15-11-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 9. OTRAS QUE INDIQUE EL DOCENTE -->
+          <section id="otras-evidencias" class="evidence-section" data-category="otras-evidencias">
+            <div class="evidence-section__header">
+              <div>
+                <h3 class="evidence-section__title">9. Otras que indique el docente</h3>
+                <p class="evidence-section__desc">Actividades complementarias, exposiciones, fichas o anexos solicitados.</p>
+              </div>
+              <span class="section-counter"><span class="section-counter__value">0</span> evidencias</span>
+            </div>
+
+            <div class="evidence-grid">
+              <article class="evidence-card" data-status="pending">
+                <div class="evidence-card__top">
+                  <span class="evidence-card__number">Evidencia N° 01</span>
+                  <span class="badge badge--pending">Pendiente</span>
+                </div>
+                <h4 class="evidence-card__title">[Evidencia adicional solicitada]</h4>
+                <p class="evidence-card__meta">Fecha: <time datetime="2026-11-20">20/11/2026</time></p>
+                <p class="evidence-card__desc">
+                  Documento adicional asignado por el docente como respaldo complementario.
+                </p>
+                <p class="evidence-card__filename">
+                  <code>OtrasEvidencias_01_Tema_20-11-2026_Apellido.pdf</code>
+                </p>
+                <div class="evidence-card__footer">
+                  <span class="evidence-card__state-note">Pendiente de enlace</span>
+                  <a
+                    href="#"
+                    class="btn btn--primary btn--sm evidence-card__btn drive-link"
+                    data-drive-status="pending"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver evidencia en PDF (Drive)
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Portafolio Digital Académico Individual · Listo para GitHub Pages</p>
+      <a href="#top" class="footer__top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- Aviso flotante cuando se pulsa una tarjeta sin enlace configurado -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
